@@ -1,0 +1,1 @@
+Elohim Notes. Abre la aplicación desde GitHub Pages en HTTPS. Instala desde Chrome > menú > Instalar aplicación. Los datos se guardan localmente en el navegador; usa Copia de seguridad con regularidad.
